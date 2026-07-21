@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+:root {
+  /* Neutrals - Vercel/OpenAI inspired palette */
+  --color-white: #ffffff;
+  --color-canvas: #fafafa;          /* Near-white background */
+  --color-text: #171717;            /* Near-black text */
+  --color-text-muted: #525252;     /* Secondary text */
+  --color-border: #e5e5e5;         /* Subtle borders */
+  
+  /* Accent */
+  --color-blue: #0070f3;            /* Links, focus, badges */
+  --color-blue-light: #3291ff;     /* Hover states */
+  
+  /* Interactive */
+  --color-button-primary: #000000;  /* Black CTAs */
+  --color-button-hover: #1a1a1a;   /* Slightly lighter on hover */
+  
+  /* Background variants */
+  --background: var(--color-white);
+  --foreground: var(--color-text);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  
+  /* Custom spacing for the design system */
+  --font-display-xl: 4.5rem;
+  --font-display-lg: 3.75rem;
+  --font-display-md: 3rem;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Remove default button and link styles */
+button {
+  border: none;
+  background: none;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Focus styles for accessibility */
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 2px;
+  border-radius: 0.25rem;
+}
+
+/* Scrollbar styling for webkit browsers */
+::-webkit-scrollbar {
+  width: 0.5rem;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 0.25rem;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-muted);
+}

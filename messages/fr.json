@@ -1,0 +1,197 @@
+{
+  "header": {
+    "nav": {
+      "product": "Produit",
+      "features": "Fonctionnalités", 
+      "pricing": "Tarifs",
+      "docs": "Documentation"
+    },
+    "cta": "Commencer"
+  },
+  "hero": {
+    "headline": "Créez des agents IA puissants pour tous vos flux de travail",
+    "subheading": "La plateforme conçue pour les développeurs pour créer, déployer et gérer des agents IA. Connectez vos outils, définissez des compétences et laissez vos agents gérer automatiquement des tâches complexes.",
+    "primaryCta": "Commencer à Créer",
+    "secondaryCta": "Voir la Démo"
+  },
+  "socialProof": {
+    "title": "Utilisé par des développeurs chez"
+  },
+  "features": {
+    "title": "Tout ce dont vous avez besoin pour créer des agents intelligents",
+    "subtitle": "Des chatbots simples aux systèmes multi-agents complexes, Upchat fournit les outils dont les développeurs ont besoin.",
+    "items": {
+      "orchestration": {
+        "title": "Orchestration Multi-Agents",
+        "description": "Coordonnez plusieurs agents IA pour travailler ensemble sur des tâches complexes avec un routage intelligent des tâches et une gestion d'état."
+      },
+      "skills": {
+        "title": "Système de Compétences Personnalisées",
+        "description": "Étendez les capacités des agents avec des fonctions personnalisées, des intégrations API et des connexions d'outils en utilisant notre framework de compétences flexible."
+      },
+      "multichannel": {
+        "title": "Chat Multi-Canal",
+        "description": "Déployez vos agents sur Slack, Discord, chat web et interfaces personnalisées avec une configuration unique."
+      },
+      "devtools": {
+        "title": "Outils Conçus pour les Développeurs",
+        "description": "Conçu pour les équipes techniques avec support TypeScript, APIs REST, webhooks et outils de débogage complets."
+      },
+      "nocode": {
+        "title": "Constructeur de Flux Visuel",
+        "description": "Créez des flux d'agents complexes avec notre interface sans code, parfaite pour le prototypage rapide et l'itération."
+      },
+      "enterprise": {
+        "title": "Prêt pour l'Entreprise",
+        "description": "Sécurité, conformité et évolutivité intégrées. Conforme SOC 2 avec SSO d'entreprise et journaux d'audit."
+      }
+    }
+  },
+  "howItWorks": {
+    "title": "Comment ça Marche",
+    "subtitle": "Passez de l'idée à l'agent déployé en quelques minutes",
+    "steps": {
+      "create": {
+        "title": "Créer des Agents",
+        "description": "Définissez la personnalité, les capacités et les objectifs de votre agent en utilisant notre interface intuitive de création d'agents."
+      },
+      "skills": {
+        "title": "Définir les Compétences", 
+        "description": "Connectez vos outils et APIs, ou utilisez notre bibliothèque de compétences pré-construites pour donner à vos agents des capacités puissantes."
+      },
+      "deploy": {
+        "title": "Déployer Partout",
+        "description": "Lancez vos agents sur plusieurs canaux et plateformes avec un déploiement et une surveillance en un clic."
+      }
+    }
+  },
+  "pricing": {
+    "title": "Tarifs simples et transparents",
+    "subtitle": "Commencez gratuitement, évoluez selon vos besoins",
+    "note": "Simulation de tarifs - pas de facturation réelle",
+    "tiers": {
+      "free": {
+        "name": "Gratuit",
+        "price": "0€",
+        "period": "pour toujours",
+        "description": "Parfait pour apprendre et les petits projets",
+        "features": [
+          "Jusqu'à 3 agents",
+          "1 000 messages/mois", 
+          "Bibliothèque de compétences de base",
+          "Support communautaire",
+          "Interface web"
+        ],
+        "cta": "Commencer"
+      },
+      "pro": {
+        "name": "Pro", 
+        "price": "29€",
+        "period": "par mois",
+        "description": "Pour les équipes qui créent des agents de production",
+        "popular": true,
+        "features": [
+          "Agents illimités",
+          "50 000 messages/mois",
+          "Compétences et intégrations personnalisées",
+          "Support prioritaire",
+          "Tous les canaux de déploiement",
+          "Analyses avancées",
+          "Collaboration d'équipe"
+        ],
+        "cta": "Commencer l'Essai Gratuit"
+      },
+      "enterprise": {
+        "name": "Enterprise",
+        "price": "Nous contacter",
+        "period": "",
+        "description": "Pour les organisations avec des besoins avancés",
+        "features": [
+          "Tout ce qui est dans Pro",
+          "Messages illimités",
+          "SSO et sécurité avancée",
+          "Support dédié",
+          "Intégrations personnalisées",
+          "Garantie SLA",
+          "Déploiement sur site"
+        ],
+        "cta": "Contacter les Ventes"
+      }
+    }
+  },
+  "faq": {
+    "title": "Questions Fréquemment Posées",
+    "items": {
+      "whatIsUpchat": {
+        "question": "Qu'est-ce qu'Upchat ?",
+        "answer": "Upchat est une plateforme conçue pour les développeurs pour créer, déployer et gérer des agents IA. Elle fournit des outils pour créer des agents personnalisés, définir leurs capacités par des compétences, et les déployer sur plusieurs canaux."
+      },
+      "howDifferent": {
+        "question": "En quoi Upchat est-il différent des autres plateformes IA ?",
+        "answer": "Upchat est spécialement conçu pour les développeurs et les équipes techniques. Nous fournissons des APIs complètes, un support TypeScript, des frameworks de compétences personnalisées et des capacités d'orchestration multi-agents que d'autres plateformes n'ont pas."
+      },
+      "whatSkills": {
+        "question": "Quel type de compétences puis-je créer ?",
+        "answer": "Vous pouvez créer toute compétence dont vos agents pourraient avoir besoin - intégrations API, requêtes de base de données, traitement de fichiers, calculs, connexions d'outils externes, et plus. Notre framework de compétences est très flexible et supporte le code personnalisé."
+      },
+      "deployment": {
+        "question": "Où puis-je déployer mes agents ?",
+        "answer": "Les agents peuvent être déployés sur Slack, Discord, widgets de chat web, applications personnalisées via API, webhooks, et plus. Nous supportons toutes les principales plateformes de communication et fournissons des APIs pour les intégrations personnalisées."
+      },
+      "security": {
+        "question": "À quel point Upchat est-il sécurisé ?",
+        "answer": "La sécurité est notre priorité absolue. Nous sommes conformes SOC 2, fournissons un SSO d'entreprise, des journaux d'audit, et nous nous assurons que toutes les données sont chiffrées en transit et au repos. Les clients Enterprise peuvent également déployer sur site."
+      },
+      "support": {
+        "question": "Quel support offrez-vous ?",
+        "answer": "Nous fournissons un support communautaire pour les utilisateurs gratuits, un support prioritaire pour les utilisateurs Pro, et un support dédié pour les clients Enterprise. Nous maintenons également une documentation complète et des tutoriels."
+      }
+    }
+  },
+  "cta": {
+    "title": "Prêt à créer votre premier agent ?",
+    "subtitle": "Rejoignez des milliers de développeurs qui créent déjà avec Upchat",
+    "emailPlaceholder": "Entrez votre email",
+    "button": "Commencer Gratuitement",
+    "note": "Aucune carte de crédit requise"
+  },
+  "footer": {
+    "product": {
+      "title": "Produit",
+      "links": {
+        "features": "Fonctionnalités",
+        "pricing": "Tarifs", 
+        "docs": "Documentation",
+        "api": "Référence API"
+      }
+    },
+    "company": {
+      "title": "Entreprise",
+      "links": {
+        "about": "À Propos",
+        "blog": "Blog",
+        "careers": "Carrières",
+        "contact": "Contact"
+      }
+    },
+    "resources": {
+      "title": "Ressources",
+      "links": {
+        "guides": "Guides",
+        "tutorials": "Tutoriels",
+        "community": "Communauté",
+        "support": "Support"
+      }
+    },
+    "legal": {
+      "title": "Légal",
+      "links": {
+        "privacy": "Politique de Confidentialité",
+        "terms": "Conditions d'Utilisation",
+        "security": "Sécurité"
+      }
+    },
+    "copyright": "© 2024 Upchat. Tous droits réservés.",
+    "description": "La plateforme conçue pour les développeurs pour les agents IA."
+  }
+}

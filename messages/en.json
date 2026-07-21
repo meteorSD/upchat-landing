@@ -1,0 +1,197 @@
+{
+  "header": {
+    "nav": {
+      "product": "Product",
+      "features": "Features", 
+      "pricing": "Pricing",
+      "docs": "Docs"
+    },
+    "cta": "Get Started"
+  },
+  "hero": {
+    "headline": "Build powerful AI agents for any workflow",
+    "subheading": "The developer-first platform for creating, deploying, and managing AI agents. Connect your tools, define skills, and let your agents handle complex tasks automatically.",
+    "primaryCta": "Start Building",
+    "secondaryCta": "View Demo"
+  },
+  "socialProof": {
+    "title": "Trusted by developers at"
+  },
+  "features": {
+    "title": "Everything you need to build intelligent agents",
+    "subtitle": "From simple chatbots to complex multi-agent systems, Upchat provides the tools developers need.",
+    "items": {
+      "orchestration": {
+        "title": "Multi-Agent Orchestration",
+        "description": "Coordinate multiple AI agents to work together on complex tasks with intelligent task routing and state management."
+      },
+      "skills": {
+        "title": "Custom Skills System",
+        "description": "Extend agent capabilities with custom functions, API integrations, and tool connections using our flexible skills framework."
+      },
+      "multichannel": {
+        "title": "Multi-Channel Chat",
+        "description": "Deploy your agents across Slack, Discord, web chat, and custom interfaces with a single configuration."
+      },
+      "devtools": {
+        "title": "Developer-First Tools",
+        "description": "Built for technical teams with TypeScript support, REST APIs, webhooks, and comprehensive debugging tools."
+      },
+      "nocode": {
+        "title": "Visual Workflow Builder",
+        "description": "Create complex agent workflows with our no-code interface, perfect for rapid prototyping and iteration."
+      },
+      "enterprise": {
+        "title": "Enterprise Ready",
+        "description": "Security, compliance, and scalability built-in. SOC 2 compliant with enterprise SSO and audit logs."
+      }
+    }
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "subtitle": "Get from idea to deployed agent in minutes",
+    "steps": {
+      "create": {
+        "title": "Create Agents",
+        "description": "Define your agent's personality, capabilities, and goals using our intuitive agent builder interface."
+      },
+      "skills": {
+        "title": "Define Skills", 
+        "description": "Connect your tools and APIs, or use our pre-built skills library to give your agents powerful capabilities."
+      },
+      "deploy": {
+        "title": "Deploy Everywhere",
+        "description": "Launch your agents across multiple channels and platforms with one-click deployment and monitoring."
+      }
+    }
+  },
+  "pricing": {
+    "title": "Simple, transparent pricing",
+    "subtitle": "Start free, scale as you grow",
+    "note": "Pricing simulation - not real billing",
+    "tiers": {
+      "free": {
+        "name": "Free",
+        "price": "$0",
+        "period": "forever",
+        "description": "Perfect for learning and small projects",
+        "features": [
+          "Up to 3 agents",
+          "1,000 messages/month", 
+          "Basic skills library",
+          "Community support",
+          "Web interface"
+        ],
+        "cta": "Get Started"
+      },
+      "pro": {
+        "name": "Pro", 
+        "price": "$29",
+        "period": "per month",
+        "description": "For teams building production agents",
+        "popular": true,
+        "features": [
+          "Unlimited agents",
+          "50,000 messages/month",
+          "Custom skills & integrations",
+          "Priority support",
+          "All deployment channels",
+          "Advanced analytics",
+          "Team collaboration"
+        ],
+        "cta": "Start Free Trial"
+      },
+      "enterprise": {
+        "name": "Enterprise",
+        "price": "Contact us",
+        "period": "",
+        "description": "For organizations with advanced needs",
+        "features": [
+          "Everything in Pro",
+          "Unlimited messages",
+          "SSO & advanced security",
+          "Dedicated support",
+          "Custom integrations",
+          "SLA guarantee",
+          "On-premise deployment"
+        ],
+        "cta": "Contact Sales"
+      }
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "items": {
+      "whatIsUpchat": {
+        "question": "What is Upchat?",
+        "answer": "Upchat is a developer-first platform for building, deploying, and managing AI agents. It provides tools for creating custom agents, defining their capabilities through skills, and deploying them across multiple channels."
+      },
+      "howDifferent": {
+        "question": "How is Upchat different from other AI platforms?",
+        "answer": "Upchat is built specifically for developers and technical teams. We provide comprehensive APIs, TypeScript support, custom skills frameworks, and multi-agent orchestration capabilities that other platforms lack."
+      },
+      "whatSkills": {
+        "question": "What kind of skills can I create?",
+        "answer": "You can create any skill that your agents might need - API integrations, database queries, file processing, calculations, external tool connections, and more. Our skills framework is highly flexible and supports custom code."
+      },
+      "deployment": {
+        "question": "Where can I deploy my agents?",
+        "answer": "Agents can be deployed to Slack, Discord, web chat widgets, custom applications via API, webhooks, and more. We support all major communication platforms and provide APIs for custom integrations."
+      },
+      "security": {
+        "question": "How secure is Upchat?",
+        "answer": "Security is our top priority. We're SOC 2 compliant, provide enterprise SSO, audit logging, and ensure all data is encrypted in transit and at rest. Enterprise customers can also deploy on-premise."
+      },
+      "support": {
+        "question": "What support do you offer?",
+        "answer": "We provide community support for free users, priority support for Pro users, and dedicated support for Enterprise customers. We also maintain comprehensive documentation and tutorials."
+      }
+    }
+  },
+  "cta": {
+    "title": "Ready to build your first agent?",
+    "subtitle": "Join thousands of developers already building with Upchat",
+    "emailPlaceholder": "Enter your email",
+    "button": "Start Building Free",
+    "note": "No credit card required"
+  },
+  "footer": {
+    "product": {
+      "title": "Product",
+      "links": {
+        "features": "Features",
+        "pricing": "Pricing", 
+        "docs": "Documentation",
+        "api": "API Reference"
+      }
+    },
+    "company": {
+      "title": "Company",
+      "links": {
+        "about": "About",
+        "blog": "Blog",
+        "careers": "Careers",
+        "contact": "Contact"
+      }
+    },
+    "resources": {
+      "title": "Resources",
+      "links": {
+        "guides": "Guides",
+        "tutorials": "Tutorials",
+        "community": "Community",
+        "support": "Support"
+      }
+    },
+    "legal": {
+      "title": "Legal",
+      "links": {
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Service",
+        "security": "Security"
+      }
+    },
+    "copyright": "© 2024 Upchat. All rights reserved.",
+    "description": "The developer-first platform for AI agents."
+  }
+}
